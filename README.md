@@ -60,17 +60,6 @@ criticamente os resultados e entrega **dashboard e apresentação** em linguagem
 *Stack:* Claude Code · Python · pandas · Jupyter MCP · uv
 → **Estudo de caso público:** [diagnóstico de rentabilidade de uma rede de restaurantes](https://github.com/fabiodevsp/analise-rentabilidade-restaurantes)
 
-### 🎬 Edição de vídeo com IA
-Agente que edita Reels e vídeos promocionais: transcreve cada palavra, propõe o roteiro visual,
-cria legendas animadas e **animações que reagem ao que é dito**, sincroniza efeitos sonoros e música,
-e gera **capas** para Instagram, TikTok e YouTube.
-
-| Antes (original) | Depois (editado pela solução) | Capa gerada |
-|:---:|:---:|:---:|
-| <img src="assets/reels-antes.gif" width="220"/> | <img src="assets/reels-depois.gif" width="220"/> | <img src="assets/capa.jpg" width="220"/> |
-
-*Stack:* Claude Code · Python · FFmpeg · HyperFrames · Whisper · Robust Video Matting · Depth Anything · Real-ESRGAN · MediaPipe
-
 ### 🌐 Criação de sites com IA
 Agente web designer: entrevista o cliente, pesquisa referências reais do setor, propõe o plano de
 design e constrói sites rápidos, acessíveis e com SEO — sem inventar conteúdo.
@@ -79,6 +68,7 @@ design e constrói sites rápidos, acessíveis e com SEO — sem inventar conte�
 ## Em andamento
 - 📚 Fundamentos de engenharia de IA: LLMs, agentes, avaliação e MCP
 - 📈 Análises públicas com dados abertos (em breve aqui)
+- 🎬 Nova demonstração de edição de vídeo com IA (em breve aqui)
 - 🎮 Jogos e 📚 plataformas de estudo (em breve aqui)
 
 ## Contato
@@ -101,8 +91,7 @@ what each decision is worth, with an interactive dashboard and a partner deck. A
 🎬 AI video editing and 🌐 AI websites. Currently deepening my **AI engineering** skills (LLMs, agents, evals, MCP).
 
 **Solutions (private repos, live demo on request):** 📊 AI data analyst (auto-bootstrapped Jupyter, guided
-analysis, HTML dashboards and decks) · 🎬 AI video studio (word-level transcription, context-aware motion
-graphics, synced SFX/music, platform-ready thumbnails) · 🌐 AI website studio (research-driven
+analysis, HTML dashboards and decks) · 🌐 AI website studio (research-driven
 design, fast, accessible, SEO-ready).
 
 **Featured public case study:** [restaurant chain profitability diagnosis](https://github.com/fabiodevsp/analise-rentabilidade-restaurantes) — Python/Jupyter analysis,
