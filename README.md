@@ -1,6 +1,6 @@
 <h1 align="center">Fabio Lopes</h1>
 <p align="center">
-  ✈️ 16 anos na aviação · 🤖 Crio soluções com IA para pessoas e negócios · 📊 Rumo a AI Engineer & Data Analyst
+  ✈️ 16 anos na aviação · 📊 Análise de dados e painéis para decisão · 🤖 Soluções com agentes de IA para negócios
 </p>
 
 <p align="center">
@@ -14,14 +14,23 @@
 
 🇧🇷 Português · [🇺🇸 English](#-english)
 
+## Como posso ajudar o seu negócio
+- 📊 **Análise de dados e painéis para decisão** (especialidade principal): pego as planilhas da empresa
+  (vendas, despesas, extratos, estoque), confiro uma fonte contra a outra e entrego **onde o dinheiro está
+  indo, o que fazer e quanto cada decisão vale**, com painel interativo e apresentação para os sócios.
+  → [Veja um estudo de caso completo, ao vivo](https://fabiodevsp.github.io/analise-rentabilidade-restaurantes/)
+- 🤖 **Automação com agentes de IA**: tarefas repetitivas viram procedimentos com regras claras e um humano
+  aprovando o que importa.
+- 🎬🌐 **Também faço**: edição de vídeo e criação de sites com IA.
+
 ## Sobre mim
 Trabalho há **16 anos na aviação**, onde segurança, processos e checklists não são opcionais.
 Levo essa mesma disciplina para a **inteligência artificial**: crio soluções com agentes de IA que
 resolvem problemas reais — produzir vídeos, criar sites, analisar dados — sempre com regras claras,
 revisão rigorosa e **um humano aprovando as decisões importantes**.
 
-Hoje estudo e pratico **análise de dados com IA** e estou me aprofundando para me tornar um
-**engenheiro de IA** e um **analista de dados** de excelência.
+Hoje entrego **análises de dados e painéis para decisão** com apoio de IA, e sigo me aprofundando em
+**engenharia de IA** (LLMs, agentes, avaliação e MCP).
 
 ## ⭐ Projeto em destaque: diagnóstico de rentabilidade de restaurantes
 **"Vendemos mais. Sobra menos. Por quê?"** Estudo de caso de uma rede com três unidades: conciliei vendas,
@@ -41,7 +50,15 @@ Painel e análise conferidos entre si: **23 de 23 números batem ao centavo**.
 - **Local, gratuito e com licenças limpas** — modelos rodando na própria GPU, sem expor dados.
 - **Revisão em duas passadas** — como profissional e como quem vai usar o resultado.
 
-## Soluções (repositórios privados)
+## Soluções
+Os repositórios destas soluções são privados; mostro cada uma funcionando em uma demonstração a pedido.
+O estudo de caso de análise de dados é público.
+
+### 📊 Análise de dados com IA
+Agente analista: monta o ambiente sozinho, conduz a análise no Jupyter uma pergunta por vez, revisa
+criticamente os resultados e entrega **dashboard e apresentação** em linguagem de negócio.
+*Stack:* Claude Code · Python · pandas · Jupyter MCP · uv
+→ **Estudo de caso público:** [diagnóstico de rentabilidade de uma rede de restaurantes](https://github.com/fabiodevsp/analise-rentabilidade-restaurantes)
 
 ### 🎬 Edição de vídeo com IA
 Agente que edita Reels e vídeos promocionais: transcreve cada palavra, propõe o roteiro visual,
@@ -58,12 +75,6 @@ e gera **capas** para Instagram, TikTok e YouTube.
 Agente web designer: entrevista o cliente, pesquisa referências reais do setor, propõe o plano de
 design e constrói sites rápidos, acessíveis e com SEO — sem inventar conteúdo.
 *Stack:* Claude Code · HTML/CSS/JS · GSAP · Lenis · Playwright MCP
-
-### 📊 Análise de dados com IA
-Agente analista: monta o ambiente sozinho, conduz a análise no Jupyter uma pergunta por vez, revisa
-criticamente os resultados e entrega **dashboard e apresentação** em linguagem de negócio.
-*Stack:* Claude Code · Python · pandas · Jupyter MCP · uv
-→ **Estudo de caso público:** [diagnóstico de rentabilidade de uma rede de restaurantes](https://github.com/fabiodevsp/analise-rentabilidade-restaurantes)
 
 ## Em andamento
 - 📚 Fundamentos de engenharia de IA: LLMs, agentes, avaliação e MCP
@@ -82,13 +93,17 @@ Quer uma análise, um painel ou uma solução com IA para o seu negócio? Fale c
 **Fabio Lopes** — 16 years in aviation, where safety, process and checklists are non-negotiable.
 I bring that discipline to AI: I build **AI-agent solutions** for people and businesses — video
 production, websites and data analysis — with explicit house rules, reusable skills, rigorous
-review and **human-in-the-loop approval**. Currently deepening my skills to become an **AI Engineer**
-and **Data Analyst**.
+review and **human-in-the-loop approval**.
 
-**Solutions (private repos):** 🎬 AI video studio (word-level transcription, context-aware motion
+**What I deliver:** 📊 **data analysis and decision dashboards** (core service): I reconcile a company's
+spreadsheets (sales, expenses, bank statements, inventory) and show where the money goes, what to do and
+what each decision is worth, with an interactive dashboard and a partner deck. Also: 🤖 AI-agent automation,
+🎬 AI video editing and 🌐 AI websites. Currently deepening my **AI engineering** skills (LLMs, agents, evals, MCP).
+
+**Solutions (private repos, live demo on request):** 📊 AI data analyst (auto-bootstrapped Jupyter, guided
+analysis, HTML dashboards and decks) · 🎬 AI video studio (word-level transcription, context-aware motion
 graphics, synced SFX/music, platform-ready thumbnails) · 🌐 AI website studio (research-driven
-design, fast, accessible, SEO-ready) · 📊 AI data analyst (auto-bootstrapped Jupyter, guided
-analysis, HTML dashboards and decks).
+design, fast, accessible, SEO-ready).
 
 **Featured public case study:** [restaurant chain profitability diagnosis](https://github.com/fabiodevsp/analise-rentabilidade-restaurantes) — Python/Jupyter analysis,
 interactive dashboard and partner deck ([live demo](https://fabiodevsp.github.io/analise-rentabilidade-restaurantes/)). **Contact:** WhatsApp +55 11 99420-2038 · fabio_lopes19@hotmail.com
