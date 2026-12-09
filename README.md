@@ -23,6 +23,16 @@ revisão rigorosa e **um humano aprovando as decisões importantes**.
 Hoje estudo e pratico **análise de dados com IA** e estou me aprofundando para me tornar um
 **engenheiro de IA** e um **analista de dados** de excelência.
 
+## ⭐ Projeto em destaque: diagnóstico de rentabilidade de restaurantes
+**"Vendemos mais. Sobra menos. Por quê?"** Estudo de caso de uma rede com três unidades: conciliei vendas,
+aplicativos de delivery, despesas, extratos, folha e estoque, encontrei para onde o dinheiro estava indo
+e respondi às 11 perguntas do dono e dos sócios, com um plano de 3 meses que vale **+R$ 69,9 mil**.
+Painel e análise conferidos entre si: **23 de 23 números batem ao centavo**.
+
+<a href="https://fabiodevsp.github.io/analise-rentabilidade-restaurantes/"><img src="assets/estudo-restaurantes.jpg" alt="Dashboard do estudo de caso de restaurantes" width="100%"/></a>
+
+[▶ Abrir o dashboard](https://fabiodevsp.github.io/analise-rentabilidade-restaurantes/dashboard.html) · [▶ Abrir a apresentação](https://fabiodevsp.github.io/analise-rentabilidade-restaurantes/apresentacao.html) · [Ver o código e a análise](https://github.com/fabiodevsp/analise-rentabilidade-restaurantes)
+
 ## Como eu construo soluções com IA
 - **Agentes com regras de casa** — o agente segue acordos explícitos (o que pode, o que não pode,
   quando perguntar), como um procedimento operacional.
@@ -53,10 +63,18 @@ design e constrói sites rápidos, acessíveis e com SEO — sem inventar conte�
 Agente analista: monta o ambiente sozinho, conduz a análise no Jupyter uma pergunta por vez, revisa
 criticamente os resultados e entrega **dashboard e apresentação** em linguagem de negócio.
 *Stack:* Claude Code · Python · pandas · Jupyter MCP · uv
+→ **Estudo de caso público:** [diagnóstico de rentabilidade de uma rede de restaurantes](https://github.com/fabiodevsp/analise-rentabilidade-restaurantes)
 
 ## Em andamento
 - 📚 Fundamentos de engenharia de IA: LLMs, agentes, avaliação e MCP
 - 📈 Análises públicas com dados abertos (em breve aqui)
+- 🎮 Jogos e 📚 plataformas de estudo (em breve aqui)
+
+## Contato
+Quer uma análise, um painel ou uma solução com IA para o seu negócio? Fale comigo:
+
+<a href="https://wa.me/5511994202038"><img src="https://img.shields.io/badge/WhatsApp-(11)_99420--2038-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
+<a href="mailto:fabio_lopes19@hotmail.com"><img src="https://img.shields.io/badge/E--mail-fabio__lopes19@hotmail.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="E-mail"/></a>
 
 ---
 
@@ -71,3 +89,6 @@ and **Data Analyst**.
 graphics, synced SFX/music, platform-ready thumbnails) · 🌐 AI website studio (research-driven
 design, fast, accessible, SEO-ready) · 📊 AI data analyst (auto-bootstrapped Jupyter, guided
 analysis, HTML dashboards and decks).
+
+**Featured public case study:** [restaurant chain profitability diagnosis](https://github.com/fabiodevsp/analise-rentabilidade-restaurantes) — Python/Jupyter analysis,
+interactive dashboard and partner deck ([live demo](https://fabiodevsp.github.io/analise-rentabilidade-restaurantes/)). **Contact:** WhatsApp +55 11 99420-2038 · fabio_lopes19@hotmail.com
