@@ -7,8 +7,6 @@
   <img src="https://img.shields.io/badge/Claude_Code-agents-D97757?style=flat-square" />
   <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Jupyter-pandas-F37626?style=flat-square&logo=jupyter&logoColor=white" />
-  <img src="https://img.shields.io/badge/FFmpeg-video-007808?style=flat-square&logo=ffmpeg&logoColor=white" />
-  <img src="https://img.shields.io/badge/Computer_Vision-local_GPU-5C3EE8?style=flat-square" />
   <img src="https://img.shields.io/badge/MCP-tools-111111?style=flat-square" />
 </p>
 
@@ -23,15 +21,6 @@
   aprovando o que importa.
 - 🎬🌐 **Também faço**: edição de vídeo e criação de sites com IA.
 
-## Sobre mim
-Trabalho há **16 anos na aviação**, onde segurança, processos e checklists não são opcionais.
-Levo essa mesma disciplina para a **inteligência artificial**: crio soluções com agentes de IA que
-resolvem problemas reais — produzir vídeos, criar sites, analisar dados — sempre com regras claras,
-revisão rigorosa e **um humano aprovando as decisões importantes**.
-
-Hoje entrego **análises de dados e painéis para decisão** com apoio de IA, e sigo me aprofundando em
-**engenharia de IA** (LLMs, agentes, avaliação e MCP).
-
 ## ⭐ Projeto em destaque: diagnóstico de rentabilidade de restaurantes
 **"Vendemos mais. Sobra menos. Por quê?"** Estudo de caso de uma rede com três unidades: conciliei vendas,
 aplicativos de delivery, despesas, extratos, folha e estoque, encontrei para onde o dinheiro estava indo
@@ -42,13 +31,42 @@ Painel e análise conferidos entre si: **23 de 23 números batem ao centavo**.
 
 [▶ Abrir o dashboard](https://fabiodevsp.github.io/analise-rentabilidade-restaurantes/dashboard.html) · [▶ Abrir a apresentação](https://fabiodevsp.github.io/analise-rentabilidade-restaurantes/apresentacao.html) · [Ver o código e a análise](https://github.com/fabiodevsp/analise-rentabilidade-restaurantes)
 
-## Como eu construo soluções com IA
+## Como funciona
+1. **Conversa inicial** — você conta o que quer descobrir ou decidir, e eu digo se os seus dados respondem.
+2. **Proposta** — escopo, entregas e prazo combinados por escrito antes de começar.
+3. **Envio das planilhas** — do jeito que estão: Excel, CSV, exportação do sistema ou extrato. A organização é comigo.
+4. **Entrega** — painel interativo e apresentação, numa conversa em que explico cada número e respondo às suas perguntas.
+
+## Por que trabalhar comigo
+- **Números conferidos** — cada fonte é cruzada com outra antes de qualquer conclusão. No estudo de caso,
+  o painel confere 23 de 23 números com a análise, ao centavo.
+- **Nada inventado** — o que a planilha não diz aparece como "não informado". Fato, projeção e hipótese
+  ficam separados e identificados.
+- **Seus dados protegidos** — CPF, contas bancárias, chaves Pix e dados de funcionários não aparecem em
+  nenhuma entrega, e nenhum arquivo seu é publicado. Para portfólio, só com dados trocados e com a sua autorização.
+- **Você decide** — a IA acelera o trabalho; eu reviso tudo e nada é entregue sem a sua aprovação.
+- **Linguagem de negócio** — sem jargão: um painel que você entende e uma apresentação que você leva para a reunião.
+
+<details>
+<summary><b>Para quem é técnico: como eu construo soluções com IA</b></summary>
+
 - **Agentes com regras de casa** — o agente segue acordos explícitos (o que pode, o que não pode,
   quando perguntar), como um procedimento operacional.
 - **Procedimentos reutilizáveis (skills)** — cada tarefa tem um passo a passo testado.
 - **Humano no ciclo** — a IA propõe; a aprovação vem antes de qualquer entrega.
-- **Local, gratuito e com licenças limpas** — modelos rodando na própria GPU, sem expor dados.
+- **Modelos locais quando possível** — visão computacional e áudio rodando na própria GPU, com licenças limpas.
 - **Revisão em duas passadas** — como profissional e como quem vai usar o resultado.
+
+</details>
+
+## Sobre mim
+Trabalho há **16 anos na aviação**, onde segurança, processos e checklists não são opcionais.
+Levo essa mesma disciplina para a **inteligência artificial**: crio soluções com agentes de IA que
+resolvem problemas reais — analisar dados, criar sites, produzir vídeos — sempre com regras claras,
+revisão rigorosa e **um humano aprovando as decisões importantes**.
+
+Hoje entrego **análises de dados e painéis para decisão** com apoio de IA, e sigo me aprofundando em
+**engenharia de IA** (LLMs, agentes, avaliação e MCP).
 
 ## Soluções
 Os repositórios destas soluções são privados; mostro cada uma funcionando em uma demonstração a pedido.
@@ -66,10 +84,8 @@ design e constrói sites rápidos, acessíveis e com SEO — sem inventar conte�
 *Stack:* Claude Code · HTML/CSS/JS · GSAP · Lenis · Playwright MCP
 
 ## Em andamento
-- 📚 Fundamentos de engenharia de IA: LLMs, agentes, avaliação e MCP
-- 📈 Análises públicas com dados abertos (em breve aqui)
-- 🎬 Nova demonstração de edição de vídeo com IA (em breve aqui)
-- 🎮 Jogos e 📚 plataformas de estudo (em breve aqui)
+- 📚 Aprofundamento em engenharia de IA: LLMs, agentes, avaliação e MCP
+- 🔜 Próximas publicações: novos estudos de caso de dados, demonstração de edição de vídeo com IA, jogos e plataformas de estudo
 
 ## Contato
 Quer uma análise, um painel ou uma solução com IA para o seu negócio? Fale comigo:
@@ -81,8 +97,8 @@ Quer uma análise, um painel ou uma solução com IA para o seu negócio? Fale c
 
 ## 🇺🇸 English
 **Fabio Lopes** — 16 years in aviation, where safety, process and checklists are non-negotiable.
-I bring that discipline to AI: I build **AI-agent solutions** for people and businesses — video
-production, websites and data analysis — with explicit house rules, reusable skills, rigorous
+I bring that discipline to AI: I build **AI-agent solutions** for people and businesses — data
+analysis, websites and video production — with explicit house rules, reusable skills, rigorous
 review and **human-in-the-loop approval**.
 
 **What I deliver:** 📊 **data analysis and decision dashboards** (core service): I reconcile a company's
