@@ -16,20 +16,27 @@
 - 📊 **Análise de dados e painéis para decisão** (especialidade principal): pego as planilhas da empresa
   (vendas, despesas, extratos, estoque), confiro uma fonte contra a outra e entrego **onde o dinheiro está
   indo, o que fazer e quanto cada decisão vale**, com painel interativo e apresentação para os sócios.
-  → [Veja um estudo de caso completo, ao vivo](https://fabiodevsp.github.io/analise-rentabilidade-restaurantes/)
+  → Veja estudos de caso completos, ao vivo: [vendas com painel que a equipe atualiza sozinha](https://fabiodevsp.github.io/analise-vendas-vertice-comercial/) · [rentabilidade de restaurantes](https://fabiodevsp.github.io/analise-rentabilidade-restaurantes/)
 - 🤖 **Automação com agentes de IA**: tarefas repetitivas viram procedimentos com regras claras e um humano
   aprovando o que importa.
 - 🎬🌐 **Também faço**: edição de vídeo e criação de sites com IA.
 
-## ⭐ Projeto em destaque: diagnóstico de rentabilidade de restaurantes
-**"Vendemos mais. Sobra menos. Por quê?"** Estudo de caso de uma rede com três unidades: conciliei vendas,
-aplicativos de delivery, despesas, extratos, folha e estoque, encontrei para onde o dinheiro estava indo
-e respondi às 11 perguntas do dono e dos sócios, com um plano de 3 meses que vale **+R$ 69,9 mil**.
-Painel e análise conferidos entre si: **23 de 23 números batem ao centavo**.
+## ⭐ Projeto em destaque: painel de vendas que a equipe atualiza sozinha
+**"Planilhas espalhadas. Um painel que a equipe atualiza sozinha."** Estudo de caso de uma empresa de
+equipamentos, suprimentos e serviços. Analisei dois anos de vendas, regiões e campanhas, respondi às 6 perguntas
+do gestor comercial e entreguei um painel que **a própria equipe atualiza com as próximas planilhas, sem login,
+sem instalar nada e sem internet**. O painel faz a limpeza e mostra um relatório antes de mudar qualquer número.
+A análise mostrou, entre outros pontos, que a verba de campanha subiu **37,6%** e a receita atribuída só **7,9%**.
 
-<a href="https://fabiodevsp.github.io/analise-rentabilidade-restaurantes/"><img src="assets/estudo-restaurantes.jpg" alt="Dashboard do estudo de caso de restaurantes" width="100%"/></a>
+<a href="https://fabiodevsp.github.io/analise-vendas-vertice-comercial/"><img src="assets/estudo-vertice.jpg" alt="Painel do estudo de caso de vendas" width="100%"/></a>
 
-[▶ Abrir o dashboard](https://fabiodevsp.github.io/analise-rentabilidade-restaurantes/dashboard.html) · [▶ Abrir a apresentação](https://fabiodevsp.github.io/analise-rentabilidade-restaurantes/apresentacao.html) · [Ver o código e a análise](https://github.com/fabiodevsp/analise-rentabilidade-restaurantes)
+[▶ Abrir o painel](https://fabiodevsp.github.io/analise-vendas-vertice-comercial/dashboard.html) · [▶ Abrir a apresentação](https://fabiodevsp.github.io/analise-vendas-vertice-comercial/apresentacao.html) · [Ver o código e a análise](https://github.com/fabiodevsp/analise-vendas-vertice-comercial)
+
+### Outros estudos de caso
+- 🍽️ **[Diagnóstico de rentabilidade de restaurantes](https://github.com/fabiodevsp/analise-rentabilidade-restaurantes)**: "Vendemos mais. Sobra menos. Por quê?"
+  Conciliei vendas, delivery, despesas, extratos, folha e estoque de uma rede com três unidades e respondi às
+  11 perguntas do dono e dos sócios, com um plano de 3 meses que vale **+R$ 69,9 mil**. Painel e análise
+  conferidos entre si: **23 de 23 números batem ao centavo**. [▶ Ver ao vivo](https://fabiodevsp.github.io/analise-rentabilidade-restaurantes/)
 
 ## Como funciona
 1. **Conversa inicial** — você conta o que quer descobrir ou decidir, e eu digo se os seus dados respondem.
@@ -38,7 +45,7 @@ Painel e análise conferidos entre si: **23 de 23 números batem ao centavo**.
 4. **Entrega** — painel interativo e apresentação, numa conversa em que explico cada número e respondo às suas perguntas.
 
 ## Por que trabalhar comigo
-- **Números conferidos** — cada fonte é cruzada com outra antes de qualquer conclusão. No estudo de caso,
+- **Números conferidos** — cada fonte é cruzada com outra antes de qualquer conclusão. No estudo dos restaurantes,
   o painel confere 23 de 23 números com a análise, ao centavo.
 - **Nada inventado** — o que a planilha não diz aparece como "não informado". Fato, projeção e hipótese
   ficam separados e identificados.
@@ -70,13 +77,13 @@ Hoje entrego **análises de dados e painéis para decisão** com apoio de IA, e 
 
 ## Soluções
 Os repositórios destas soluções são privados; mostro cada uma funcionando em uma demonstração a pedido.
-O estudo de caso de análise de dados é público.
+Os estudos de caso de análise de dados são públicos.
 
 ### 📊 Análise de dados com IA
 Agente analista: monta o ambiente sozinho, conduz a análise no Jupyter uma pergunta por vez, revisa
 criticamente os resultados e entrega **dashboard e apresentação** em linguagem de negócio.
 *Stack:* Claude Code · Python · pandas · Jupyter MCP · uv
-→ **Estudo de caso público:** [diagnóstico de rentabilidade de uma rede de restaurantes](https://github.com/fabiodevsp/analise-rentabilidade-restaurantes)
+→ **Estudos de caso públicos:** [vendas com painel que a equipe atualiza sozinha](https://github.com/fabiodevsp/analise-vendas-vertice-comercial) · [diagnóstico de rentabilidade de uma rede de restaurantes](https://github.com/fabiodevsp/analise-rentabilidade-restaurantes)
 
 ### 🌐 Criação de sites com IA
 Agente web designer: entrevista o cliente, pesquisa referências reais do setor, propõe o plano de
@@ -110,5 +117,6 @@ what each decision is worth, with an interactive dashboard and a partner deck. A
 analysis, HTML dashboards and decks) · 🌐 AI website studio (research-driven
 design, fast, accessible, SEO-ready).
 
-**Featured public case study:** [restaurant chain profitability diagnosis](https://github.com/fabiodevsp/analise-rentabilidade-restaurantes) — Python/Jupyter analysis,
-interactive dashboard and partner deck ([live demo](https://fabiodevsp.github.io/analise-rentabilidade-restaurantes/)). **Contact:** WhatsApp +55 11 99420-2038 · fabio_lopes19@hotmail.com
+**Featured public case study:** [sales analysis with a self-updating dashboard](https://github.com/fabiodevsp/analise-vendas-vertice-comercial): two years of product and
+service sales, a dashboard the client's team updates on its own (no login, no install, no internet) and a board deck
+([live demo](https://fabiodevsp.github.io/analise-vendas-vertice-comercial/)). **Also:** [restaurant chain profitability diagnosis](https://github.com/fabiodevsp/analise-rentabilidade-restaurantes) ([live demo](https://fabiodevsp.github.io/analise-rentabilidade-restaurantes/)). **Contact:** WhatsApp +55 11 99420-2038 · fabio_lopes19@hotmail.com
